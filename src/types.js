@@ -1,0 +1,30 @@
+export const COUNTRY_CODES = [
+  { code: "+1", country: "USA/Canada" },
+  { code: "+91", country: "India" },
+  { code: "+44", country: "UK" },
+  { code: "+61", country: "Australia" },
+  { code: "+81", country: "Japan" },
+  { code: "+49", country: "Germany" },
+  { code: "+33", country: "France" },
+  { code: "+86", country: "China" },
+  { code: "+7", country: "Russia" },
+  { code: "+55", country: "Brazil" },
+  { code: "+27", country: "South Africa" },
+  { code: "+65", country: "Singapore" },
+  { code: "+971", country: "UAE" },
+];
+
+export const COUNTRIES = [
+  "India",
+  "United States",
+  "United Kingdom",
+  "Australia",
+  "Canada",
+  "Germany",
+  "France",
+  "Japan",
+  "Singapore",
+  "Brazil",
+  "South Africa",
+  "United Arab Emirates",
+];

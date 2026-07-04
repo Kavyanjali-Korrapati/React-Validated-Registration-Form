@@ -1,0 +1,6 @@
+{
+  "name": "Validated Registration Form",
+  "description": "A responsive client-side React registration form with real-time validation, password visibility toggling, error highlighting, and summary routing using React Router.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
